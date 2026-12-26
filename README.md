@@ -4,18 +4,18 @@
 
 **A field-first Android companion for Pakistani farmers, built with Java, NASA Earth data and local languages.**
 
-![Version](https://img.shields.io/badge/version-0.11.1%20preview-D8F36F?style=flat-square&labelColor=10140D)
+![Version](https://img.shields.io/badge/version-0.12.0%20preview-D8F36F?style=flat-square&labelColor=10140D)
 ![Java](https://img.shields.io/badge/Java-17-D8F36F?style=flat-square&labelColor=10140D)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-D8F36F?style=flat-square&labelColor=10140D)
 ![Offline first](https://img.shields.io/badge/offline-first-D8F36F?style=flat-square&labelColor=10140D)
 
 <img src="docs/assets/readme-banner.jpg" alt="Pakistani rice, wheat and mustard fields with farmers at harvest" width="100%">
 
-### [Download the Android APK (0.11.1 preview, 13.8 MB)](https://github.com/abdulrehman688/agroshift_ai/raw/main/releases/AgroShift-0.11.1-preview.apk)
+### [Download the Android APK (0.12.0 standalone preview, 14.6 MB)](https://github.com/abdulrehman688/agroshift_ai/raw/main/releases/AgroShift-0.12.0-Standalone.apk)
 
 </div>
 
-> **Preview build** — Version 0.11.1 keeps the 0.11.0 features and updates Ask AgroShift. You can send questions while field data loads and retry failed messages. Both chat session tests passed. Phone testing is pending. This APK uses a development signature.
+> **Preview build** — Version 0.12.0 adds Field Lens and connects Ask AgroShift to the standalone AgroShift server. Approve each photo before upload. Use only non-sensitive crop photos. This preview uses the same development signature as 0.11.1.
 
 ## Overview
 
