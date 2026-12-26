@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: agroshift-api
+    runtime: docker
+    plan: free
+    branch: agroshift-render
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /v1/health
+    envVars:
+      - key: NEON_JDBC_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-flash-lite-latest
+      - key: GEMINI_PAID_TIER
+        value: "false"

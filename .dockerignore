@@ -1,0 +1,12 @@
+**
+!gradlew
+!gradle/
+!gradle/wrapper/
+!gradle/wrapper/**
+!backend/
+!backend/Dockerfile
+!backend/build.gradle
+!backend/settings.gradle
+!backend/src/
+!backend/src/main/
+!backend/src/main/**
