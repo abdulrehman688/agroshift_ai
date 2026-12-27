@@ -4,18 +4,18 @@
 
 **A field-first Android companion for Pakistani farmers, built with Java, NASA Earth data and local languages.**
 
-![Version](https://img.shields.io/badge/version-0.12.0%20preview-D8F36F?style=flat-square&labelColor=10140D)
+![Version](https://img.shields.io/badge/version-0.13.0%20preview-D8F36F?style=flat-square&labelColor=10140D)
 ![Java](https://img.shields.io/badge/Java-17-D8F36F?style=flat-square&labelColor=10140D)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-D8F36F?style=flat-square&labelColor=10140D)
 ![Offline first](https://img.shields.io/badge/offline-first-D8F36F?style=flat-square&labelColor=10140D)
 
 <img src="docs/assets/readme-banner.jpg" alt="Pakistani rice, wheat and mustard fields with farmers at harvest" width="100%">
 
-### [Download the Android APK (0.12.0 standalone preview, 14.6 MB)](https://github.com/abdulrehman688/agroshift_ai/raw/main/releases/AgroShift-0.12.0-Standalone.apk)
+### [Download the Android APK (0.13.0 Daily Companion preview, 14.6 MB)](https://github.com/abdulrehman688/agroshift_ai/raw/main/releases/AgroShift-0.13.0-Daily-Companion.apk)
 
 </div>
 
-> **Preview build** — Version 0.12.0 adds Field Lens and connects Ask AgroShift to the standalone AgroShift server. Approve each photo before upload. Use only non-sensitive crop photos. This preview uses the same development signature as 0.11.1.
+> **Preview build** — Version 0.13.0 adds the Today card, optional morning briefings and multilingual read aloud. Hold a bottom tab to hear a page or choose a passage. Field Lens accepts non-sensitive crop photos with your consent. This APK uses the same development signature as 0.12.0.
 
 ## Overview
 
