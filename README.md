@@ -4,18 +4,18 @@
 
 **A field-first Android companion for Pakistani farmers, built with Java, NASA Earth data and local languages.**
 
-![Version](https://img.shields.io/badge/version-0.13.1%20preview-D8F36F?style=flat-square&labelColor=10140D)
+![Version](https://img.shields.io/badge/version-0.13.2%20preview-D8F36F?style=flat-square&labelColor=10140D)
 ![Java](https://img.shields.io/badge/Java-17-D8F36F?style=flat-square&labelColor=10140D)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-D8F36F?style=flat-square&labelColor=10140D)
 ![Offline first](https://img.shields.io/badge/offline-first-D8F36F?style=flat-square&labelColor=10140D)
 
 <img src="docs/assets/readme-banner.jpg" alt="Pakistani rice, wheat and mustard fields with farmers at harvest" width="100%">
 
-### [Download the Android APK (0.13.1 Home preview, 14.6 MB)](https://github.com/abdulrehman688/agroshift_ai/raw/main/releases/AgroShift-0.13.1-Home.apk)
+### [Download the Android APK (0.13.2 Classic Home preview, 14.6 MB)](https://github.com/abdulrehman688/agroshift_ai/raw/main/releases/AgroShift-0.13.2-Classic-Home.apk)
 
 </div>
 
-> **Preview build** — Version 0.13.1 puts Today, Field Lens, Ask AgroShift, Water and Crop Plan on Home. It uses the same development signature as 0.13.0. Install over the previous version to keep local records.
+> **Preview build** — Version 0.13.2 restores seasonal Home and bilingual onboarding, keeping Today actions and reminders. It uses the same development signature as 0.13.1. Install over the previous version to keep local records.
 
 ## Overview
 
