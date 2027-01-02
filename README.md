@@ -4,18 +4,18 @@
 
 **A field-first Android companion for Pakistani farmers, built with Java, NASA Earth data and local languages.**
 
-![Version](https://img.shields.io/badge/version-0.13.4%20preview-D8F36F?style=flat-square&labelColor=10140D)
+![Version](https://img.shields.io/badge/version-0.14.0%20preview-D8F36F?style=flat-square&labelColor=10140D)
 ![Java](https://img.shields.io/badge/Java-17-D8F36F?style=flat-square&labelColor=10140D)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-D8F36F?style=flat-square&labelColor=10140D)
 ![Offline first](https://img.shields.io/badge/offline-first-D8F36F?style=flat-square&labelColor=10140D)
 
 <img src="docs/assets/readme-banner.jpg" alt="Pakistani rice, wheat and mustard fields with farmers at harvest" width="100%">
 
-### [Download the Android APK (0.13.4 Glass preview)](https://github.com/abdulrehman688/agroshift_ai/raw/main/releases/AgroShift-0.13.4-Glass.apk)
+### [Download the Android APK (0.14.0 Widgets preview)](https://github.com/abdulrehman688/agroshift_ai/raw/main/releases/AgroShift-0.14.0-Widgets.apk)
 
 </div>
 
-> **Preview build** Version 0.13.4 adds clearer Home controls, an inline crop calendar, an 8 dp grid and translucent panels. Install over 0.13.2 to keep local records. Both builds use the same development signature.
+> **Preview build** Version 0.14.0 adds four Android widgets, smart reminders and optional lock-screen status. Open Home > Widgets and alerts to set them up. Install over 0.13.4 to keep local records. Both builds use the same development signature.
 
 ## Overview
 
